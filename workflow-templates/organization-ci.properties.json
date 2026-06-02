@@ -1,0 +1,13 @@
+{
+    "name": "sample",
+    "description": "sample", 
+    "iconName": "example-icon",
+    "categories": [ 
+        "Go"
+    ],
+    "filePatterns": [ 
+        "package.json$",
+        "^Dockerfile",
+        ".*\\.md$"
+    ]
+}
